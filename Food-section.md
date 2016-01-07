@@ -4,3 +4,7 @@ That might be the growing of food, the cooking of food, or the preservation of f
 
 You can visit the Food Section of the project here:<br>
 https://github.com/krattai/Op_In/food
+
+Here is a great set of videos from Peak Moment on utilizing uneven property:<br>
+[Peak Moment on Youtube: Nook and Cranny Garden](https://www.youtube.com/watch?v=pc0bIn7T-DA&list=PLkS3k6n6My7et1hef0_741-ZXY_uBOJqQ)
+
