@@ -1,4 +1,4 @@
-Welcome to the Op_In wiki!
+Welcome to the Open Information (Op_In) project wiki!
 
 This project is focused on sharing information that could be very valuable for use in our own lives.
 
